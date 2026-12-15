@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suppression des données utilisateur — Le Chat du Jour</title>
+<meta name="description" content="Comment demander la suppression de vos données pour l'application Meta/Facebook Le Chat du Jour : contact, informations à fournir, vérification, suppression et retrait des autorisations.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0e7490">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%234f46e5'/><text x='32' y='44' font-size='30' font-family='Arial,Helvetica,sans-serif' font-weight='bold' fill='white' text-anchor='middle'>CDJ</text></svg>">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --ink:#101828;
+    --ink-soft:#475467;
+    --ink-mute:#667085;
+    --line:#e4e7ec;
+    --bg:#ffffff;
+    --bg-soft:#f8fafc;
+    --accent:#0e7490;
+    --accent-soft:#ecfeff;
+    --radius:16px;
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;line-height:1.68;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:100%;max-width:820px;margin:0 auto;padding:0 20px}
+  a{color:var(--accent)}
+  a:hover{color:#155e75}
+
+  header.site{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap;max-width:920px}
+  .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+  .brand .mark{width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800;flex:0 0 auto}
+  .brand span.txt{font-size:1.02rem}
+  nav.site-nav{display:flex;gap:8px;flex-wrap:wrap}
+  nav.site-nav a{text-decoration:none;color:var(--ink-soft);font-size:.92rem;font-weight:500;padding:8px 12px;border-radius:999px}
+  nav.site-nav a:hover{background:var(--accent-soft);color:#155e75}
+  @media (max-width:600px){
+    header.site .wrap{min-height:0;padding-top:10px;padding-bottom:12px;row-gap:6px}
+    .brand span.txt{font-size:.95rem}
+    nav.site-nav{gap:4px}
+    nav.site-nav a{font-size:.86rem;padding:6px 10px}
+  }
+
+
+  .doc-head{padding:clamp(34px,6vw,58px) 0 8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#155e75;background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin:0 0 20px}
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  h1{margin:0 0 14px;font-size:clamp(1.65rem,4.6vw,2.5rem);line-height:1.15;letter-spacing:-.025em;font-weight:800}
+  .meta{margin:0;color:var(--ink-mute);font-size:.9rem}
+  .meta strong{color:var(--ink-soft);font-weight:600}
+
+  article{padding:8px 0 0}
+  article h2{
+    font-size:clamp(1.06rem,2.6vw,1.2rem);letter-spacing:-.01em;
+    margin:clamp(30px,5vw,42px) 0 12px;padding-top:clamp(18px,3vw,24px);
+    border-top:1px solid var(--line);
+  }
+  article h2:first-of-type{border-top:0;padding-top:0;margin-top:26px}
+  article p{margin:0 0 14px;color:var(--ink-soft)}
+  article strong{color:var(--ink)}
+  article ul,article ol{margin:0 0 16px;padding-left:22px;color:var(--ink-soft)}
+  article li{margin:0 0 8px}
+  article li:last-child{margin-bottom:0}
+
+  .note{
+    border:1px solid #cdf3fb;background:#effcff;border-radius:14px;
+    padding:16px 18px;margin:22px 0;font-size:.94rem;color:#353f63;
+  }
+  .note p{margin:0;color:inherit}
+  .note strong{color:#2b3566}
+
+  .steps{list-style:none;padding:0;margin:0 0 8px;counter-reset:step}
+  .steps>li{
+    position:relative;padding:0 0 22px 52px;counter-increment:step;
+  }
+  .steps>li::before{
+    content:counter(step);
+    position:absolute;left:0;top:0;
+    width:34px;height:34px;border-radius:10px;
+    background:var(--accent-soft);color:#155e75;
+    font-size:.9rem;font-weight:700;
+    display:grid;place-items:center;
+  }
+  .steps>li:last-child{padding-bottom:0}
+  .steps h3{margin:2px 0 6px;font-size:1.02rem}
+  .steps p{margin:0 0 8px;color:var(--ink-soft)}
+  .steps p:last-child{margin-bottom:0}
+
+  .contact-panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);padding:20px;margin:18px 0 0}
+  .contact-panel p{margin:0 0 10px;font-size:.95rem}
+  .contact-panel p:last-child{margin-bottom:0}
+  .mail{display:inline-block;font-weight:600;font-size:1.02rem;word-break:break-word;text-decoration:none;border-bottom:1px solid rgba(79,70,229,.35)}
+
+  .bullets-check{list-style:none;padding:0;margin:0 0 16px}
+  .bullets-check li{position:relative;padding-left:26px;margin:0 0 10px;color:var(--ink-soft)}
+  .bullets-check li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#a5b4fc}
+
+  footer.site{border-top:1px solid var(--line);margin-top:clamp(36px,6vw,56px);padding:28px 0 40px;color:var(--ink-mute);font-size:.86rem}
+  footer.site .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+  footer.site a{color:var(--ink-mute);text-decoration:none}
+  footer.site a:hover{color:var(--accent)}
+  footer.site nav{display:flex;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">CDJ</span><span class="txt">Le Chat du Jour</span></a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="../">Accueil</a>
+      <a href="../privacy-policy/" aria-label="Politique de confidentialité">Confidentialité</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="doc-head">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Demande utilisateur</p>
+      <h1>Suppression des données utilisateur</h1>
+      <p class="meta">Application <strong>Le Chat du Jour</strong> (Meta / Facebook) — Dernière mise à jour : <strong>9 décembre 2026</strong></p>
+    </div>
+
+    <article>
+
+      <div class="note">
+        <p><strong>À savoir avant de commencer.</strong> L'application « Le Chat du Jour » ne propose pas de
+        connexion Facebook et ne conserve aucune donnée personnelle d'utilisateur (voir la
+        <a href="../privacy-policy/">politique de confidentialité</a>, section 3). Une demande de suppression
+        aboutit donc le plus souvent à une confirmation qu'aucune donnée n'est détenue, accompagnée de la
+        révocation de l'autorisation accordée à l'application. La procédure ci-dessous s'applique à toute
+        demande, quel qu'en soit le résultat.</p>
+      </div>
+
+      <h2>1. Comment demander la suppression de vos données</h2>
+      <p>
+        La demande s'effectue par e-mail, adressée au contact indiqué ci-dessous. Il n'existe pas encore de
+        formulaire en ligne : l'e-mail est le canal officiel et suffit à déclencher la procédure.
+      </p>
+      <p>Objet conseillé du message : <strong>« Demande de suppression de données — Le Chat du Jour »</strong>.</p>
+      <p>
+        Une fois la demande reçue, un accusé de réception est envoyé à l'adresse expéditrice. La demande est
+        ensuite vérifiée, traitée, puis une confirmation du résultat est envoyée par e-mail.
+      </p>
+
+      <h2>2. Adresse e-mail à contacter</h2>
+      <div class="contact-panel">
+        <p>Adresse unique pour toutes les demandes relatives aux données :</p>
+        <p><a class="mail" href="mailto:news.ai.influencer@gmail.com?subject=Demande%20de%20suppression%20de%20donn%C3%A9es%20%E2%80%94%20Le%20Chat%20du%20Jour">news.ai.influencer@gmail.com</a></p>
+      </div>
+
+      <h2>3. Informations à fournir pour identifier la demande</h2>
+      <p>Pour permettre le traitement de la demande, merci d'indiquer dans l'e-mail :</p>
+      <ul class="bullets-check">
+        <li>votre nom ou pseudonyme Facebook ;</li>
+        <li>l'adresse e-mail associée à votre compte Facebook, ou à défaut l'adresse à laquelle vous souhaitez recevoir la réponse ;</li>
+        <li>le nom exact de l'application concernée : <strong>Le Chat du Jour</strong> ;</li>
+        <li>le type de données visé par la demande (par exemple : « l'ensemble des données me concernant ») ;</li>
+        <li>si possible, la date approximative de votre interaction avec la Page ou l'application, pour faciliter la recherche.</li>
+      </ul>
+      <p>
+        Ne communiquez jamais votre mot de passe Facebook, votre jeton d'accès ou un code de sécurité : ils ne
+        sont pas nécessaires et ne seront jamais demandés.
+      </p>
+
+      <h2>4. Comment la demande sera vérifiée</h2>
+      <p>La vérification a pour seul but de s'assurer que la demande émane bien de la personne concernée. Elle repose sur :</p>
+      <ul class="bullets-check">
+        <li>l'envoi de la demande depuis une adresse e-mail identifiable ;</li>
+        <li>la cohérence entre cette adresse et les informations fournies (nom ou pseudonyme Facebook) ;</li>
+        <li>en cas de doute raisonnable, une demande de confirmation complémentaire par e-mail, sans jamais solliciter de secret d'authentification.</li>
+      </ul>
+      <p>
+        Aucune copie de pièce d'identité n'est demandée par défaut. Si une vérification supplémentaire s'avérait
+        strictement nécessaire pour traiter une demande, elle serait expliquée dans l'échange par e-mail avant
+        toute transmission.
+      </p>
+
+      <h2>5. Comment les données seront supprimées</h2>
+      <p>Après vérification, le traitement de la demande comprend :</p>
+      <ul class="bullets-check">
+        <li>la recherche, dans les moyens dont dispose l'éditeur de l'application, des données éventuellement liées à la demande ;</li>
+        <li>la suppression de ces données, ou la confirmation explicite qu'aucune donnée n'est détenue ;</li>
+        <li>la suppression des échanges par e-mail liés à la demande une fois celle-ci clôturée, sauf obligation légale de conservation contraire ;</li>
+        <li>le cas échéant, la révocation de l'autorisation que vous avez accordée à l'application.</li>
+      </ul>
+      <p>
+        Les contenus publiés sur la Page Facebook restent hébergés par Meta et se suppriment depuis Facebook
+        (voir section 7), l'application n'ayant pas la maîtrise des données conservées par la plateforme.
+      </p>
+
+      <h2>6. Comment vous serez informé du résultat</h2>
+      <p>
+        Le résultat est communiqué par e-mail à l'adresse utilisée pour la demande (ou à celle que vous aurez
+        indiquée). Ce message précise :
+      </p>
+      <ul class="bullets-check">
+        <li>la date de réception et le contenu de la demande prise en compte ;</li>
+        <li>les données effectivement trouvées et supprimées, ou l'absence de données détenues ;</li>
+        <li>les éventuelles actions restant à votre charge (par exemple le retrait de l'autorisation côté Facebook).</li>
+      </ul>
+      <p>
+        La demande est traitée dans les meilleurs délais après réception des informations nécessaires. Si des
+        éléments manquent, une demande de complément est envoyée à l'adresse expéditrice.
+      </p>
+
+      <h2>7. Comment retirer les autorisations de l'application depuis Facebook</h2>
+      <p>
+        Vous pouvez à tout moment retirer l'accès de l'application, indépendamment de toute demande de
+        suppression :
+      </p>
+      <ol class="steps">
+        <li>
+          <h3>Ouvrez vos paramètres Facebook</h3>
+          <p>Sur ordinateur : menu de votre profil → <em>Paramètres et confidentialité</em> → <em>Paramètres</em>. Sur mobile : application Facebook → menu → <em>Paramètres et confidentialité</em> → <em>Paramètres</em>.</p>
+        </li>
+        <li>
+          <h3>Accédez à « Applications et sites web »</h3>
+          <p>Section <em>Applications et sites web</em> (parfois nommée <em>Intégrations commerciales</em> pour les accès liés à une Page).</p>
+        </li>
+        <li>
+          <h3>Sélectionnez « Le Chat du Jour »</h3>
+          <p>L'application apparaît dans la liste des applications ayant accès à votre compte ou à votre Page.</p>
+        </li>
+        <li>
+          <h3>Retirez l'accès</h3>
+          <p>Cliquez sur <em>Supprimer</em> (ou <em>Retirer</em>). L'application perd immédiatement l'autorisation d'agir sur votre compte ou votre Page.</p>
+        </li>
+        <li>
+          <h3>Si vous administrez la Page</h3>
+          <p>Un administrateur de la Page peut également révoquer le jeton de Page utilisé pour la publication, ce qui désactive toute publication automatisée.</p>
+        </li>
+      </ol>
+      <p style="margin-top:16px">
+        Le retrait de l'autorisation ne supprime pas automatiquement les contenus déjà publiés sur la Page :
+        ceux-ci se suppriment depuis Facebook, comme toute publication.
+      </p>
+
+      <h2>8. Pour aller plus loin</h2>
+      <p>
+        Le détail des données traitées, des finalités et des mesures de sécurité figure dans la
+        <a href="../privacy-policy/">politique de confidentialité</a>.
+      </p>
+
+    </article>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Le Chat du Jour</span>
+    <nav aria-label="Navigation secondaire">
+      <a href="../">Accueil</a>
+      <a href="../privacy-policy/">Confidentialité</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
