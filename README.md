@@ -36,7 +36,7 @@ le-chat-du-jour/
 
 ## Contact
 
-news.ai.influencer@gmail.com
+smartcatsshorts@gmail.com
 
 ## Mise à jour du contenu
 
